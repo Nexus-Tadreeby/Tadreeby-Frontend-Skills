@@ -4,7 +4,7 @@ import { Header } from "../../layout/Header";
 import { Button } from "../../components/common/Button";
 import { Footer } from "../../layout/Footer";
 import Hero from "./components/hero";
-import Overview from "./components/Overview";
+import Overview from "./components/overview";
 import FeatureSection from "./components/featureSection";
 import HowToWork from "./components/howToWork";
 import Faq from "./components/faq";
